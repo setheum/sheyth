@@ -22,13 +22,13 @@ jobs:
     steps:
       - name: Checkout Pull Request
         if: ${{ matrix.branch == 'pull_request' }}
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           fetch-depth: 1
 
       - name: Checkout Master
         if: ${{ matrix.branch == 'master' }}
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           ref: master
           fetch-depth: 1
