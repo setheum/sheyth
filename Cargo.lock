@@ -2751,7 +2751,7 @@ dependencies = [
  "impl-serde 0.4.0",
  "ink_ir",
  "ink_primitives",
- "itertools 0.12.1",
+ "itertools 0.14.0",
  "parity-scale-codec",
  "proc-macro2",
  "quote",
@@ -2866,7 +2866,7 @@ dependencies = [
  "either",
  "impl-serde 0.4.0",
  "ink_prelude",
- "itertools 0.12.1",
+ "itertools 0.14.0",
  "proc-macro2",
  "quote",
  "syn 2.0.89",
@@ -2961,7 +2961,7 @@ dependencies = [
  "ink_prelude",
  "ink_primitives",
  "ink_storage_traits",
- "itertools 0.12.1",
+ "itertools 0.14.0",
  "pallet-contracts-uapi",
  "parity-scale-codec",
  "quickcheck",
@@ -3028,6 +3028,15 @@ name = "itertools"
 version = "0.12.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ba291022dbbd398a455acf126c1e341954079855bc60dfdda641363bd6922569"
+dependencies = [
+ "either",
+]
+
+[[package]]
+name = "itertools"
+version = "0.14.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "2b192c782037fadd9cfa75548310488aabdbf3d2da73885b31bd0abd03351285"
 dependencies = [
  "either",
 ]
