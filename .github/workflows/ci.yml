@@ -410,7 +410,7 @@ jobs:
           # FIXME: remove me after CI image gets nonroot
           chown -R nonroot:nonroot ./crate-docs
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: ${{ github.job }}-data
           path: ./crate-docs
